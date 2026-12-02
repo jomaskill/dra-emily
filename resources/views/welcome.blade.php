@@ -365,4 +365,6 @@
         @include('partials.medical-disclaimer')
 
     </main>
+
+    @include('partials.promo-popup')
 </x-site-layout>
