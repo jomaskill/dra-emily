@@ -306,7 +306,7 @@ return [
                 'heading' => 'Por que o plano é diferente do de quem tem 30',
                 'body' => [
                     'Aos 30, a harmonização costuma ser preventiva. Um pouco de toxina botulínica para as primeiras rugas de expressão e pequenos ajustes de proporção. Depois dos 40, querer resolver tudo com preenchimento é o caminho mais curto para um rosto pesado e artificial. É justamente isso que eu evito.',
-                    'O que funciona é cuidar da sustentação. Quando eu devolvo volume nos pontos que seguram o rosto, como as maçãs, o bigode chinês já suaviza, e o sulco só recebe um retoque se precisar. O [bioestimulador](procedure:bioestimulador-de-colageno) deixa a pele mais firme aos poucos, ao longo de meses. E os [fios de PDO](article:fios-de-sustentacao-antes-da-plastica) ajudam a reposicionar a pele quando a flacidez é leve ou moderada.',
+                    'O que funciona é cuidar da sustentação. Quando eu devolvo volume nos pontos que seguram o rosto, como as maçãs, o bigode chinês já suaviza, e o sulco só recebe um retoque se precisar. O [bioestimulador](procedure:bioestimulador-de-colageno) deixa a pele mais firme aos poucos, ao longo de meses. E os [fios de PDO](article:fios-de-sustentacao-antes-da-plastica) ajudam a reposicionar a pele quando a flacidez é leve ou moderada. Nessa mesma fase, o [ultrassom microfocado](article:ultrassom-microfocado) firma a pele por dentro, sem cortes.',
                 ],
             ],
             [
@@ -907,6 +907,71 @@ return [
             ['publisher' => 'ISAPS', 'title' => 'ISAPS International Survey on Aesthetic/Cosmetic Procedures performed in 2025', 'url' => 'https://www.isaps.org/media/ua4leneo/isaps-global-survey_2025.pdf', 'year' => '2026'],
             ['publisher' => 'Plastic and Reconstructive Surgery Global Open', 'title' => 'The Science and Theory behind Facial Aging', 'url' => 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4174174/', 'year' => '2013'],
             ['publisher' => 'Clinical, Cosmetic and Investigational Dermatology', 'title' => 'A Review: Causes, Consequences, and Management Strategies of Facial Overfilling', 'url' => 'https://www.dovepress.com/a-review-causes-consequences-and-management-strategies-of-facial-overf-peer-reviewed-fulltext-article-CCID', 'year' => '2025'],
+        ],
+    ],
+
+    'ultrassom-microfocado' => [
+        'title' => 'Ultrassom microfocado: firmeza sem cortes | Dra. Emily Beatriz',
+        'h1' => 'Ultrassom microfocado: firmeza de dentro para fora, sem cortes',
+        'eyebrow' => 'Flacidez',
+        'topics' => ['flacidez-e-firmeza'],
+        'meta_description' => 'Ultrassom microfocado em BH: como ele firma a pele por dentro, sem cortes, para quem é indicado e quando o resultado aparece. Com a Dra. Emily Beatriz.',
+        'excerpt' => 'O ultrassom microfocado leva calor às camadas profundas do rosto e estimula colágeno novo, sem cortes e sem agulhas. Explico como ele funciona e para quem eu indico.',
+        'published' => '2026-12-02',
+        'updated' => '2026-12-02',
+        'sections' => [
+            [
+                'heading' => 'O que é o ultrassom microfocado',
+                'body' => [
+                    'Sabe quando você olha no espelho e sente que o contorno do rosto ficou menos nítido, a pele um pouco mais solta perto da mandíbula e do pescoço? Esse é o começo da [flacidez facial](procedure:flacidez-facial), e o ultrassom microfocado é um dos tratamentos de que eu mais gosto para essa fase.',
+                    'Ele usa a energia do ultrassom concentrada em pontos muito pequenos, abaixo da superfície da pele. A pele por fora fica intacta, sem cortes e sem agulhas, enquanto o calor chega às camadas que realmente sustentam o rosto.',
+                ],
+            ],
+            [
+                'heading' => 'Como ele firma a pele por dentro',
+                'body' => [
+                    'O feixe atravessa a pele e se concentra lá embaixo, na derme profunda e numa camada de sustentação que fica entre a pele e os músculos do rosto. É a mesma camada que o cirurgião reposiciona num lifting. Nesses pontos, o calor contrai as fibras de colágeno que já existem e avisa o corpo para produzir colágeno novo.',
+                    'É por isso que eu digo que ele trabalha de dentro para fora. O efeito não vem de um produto colocado no rosto, vem do seu próprio colágeno, que vai se reorganizando nas semanas seguintes.',
+                    'No consultório eu uso o HIPRO, um equipamento de ultrassom microfocado com ponteiras que alcançam profundidades diferentes. Isso me deixa escolher, região por região, até onde a energia vai chegar, e tratar a mandíbula, a papada e a região das sobrancelhas cada uma do jeito que pede.',
+                ],
+            ],
+            [
+                'heading' => 'Para quem eu indico',
+                'body' => [
+                    'O ultrassom microfocado brilha na flacidez leve a moderada. É a mulher que começou a notar o contorno da mandíbula mais suave, a papada aparecendo nas fotos ou as sobrancelhas um pouco mais baixas, muitas vezes a partir dos 35 ou 40 anos. Se essa é a sua fase, leia também o que eu escrevi sobre [harmonização facial depois dos 40](article:harmonizacao-facial-depois-dos-40).',
+                    'Quando a flacidez já é acentuada, faço questão de ser honesta. Os tratamentos sem cirurgia melhoram muito a pele, mas não fazem o papel de um lifting cirúrgico, e eu te mostro isso na avaliação. Em muitos desses casos, os [fios de sustentação](article:fios-de-sustentacao-antes-da-plastica) entram como um bom passo antes da plástica.',
+                ],
+            ],
+            [
+                'heading' => 'Como é a sessão e quando o resultado aparece',
+                'body' => [
+                    'Antes de começar, eu limpo a pele e marco as áreas que vamos tratar. Durante a aplicação você pode sentir um calor e um leve desconforto nos pontos mais profundos, e eu vou ajustando conforme a sua sensibilidade. Depois, a pele pode ficar um pouco vermelha ou inchada por algumas horas, e você segue a sua rotina normalmente.',
+                    'O resultado é progressivo. Com uma sessão, a maioria das pessoas nota o rosto mais firme e levemente levantado entre 2 e 6 meses, conforme o colágeno novo vai se formando. Como a pele continua envelhecendo, o efeito não é permanente, e a gente combina na avaliação quando fazer uma nova sessão.',
+                ],
+            ],
+            [
+                'heading' => 'Ele combina com outros tratamentos',
+                'body' => [
+                    'Os estudos mostram bons resultados quando o ultrassom microfocado entra num plano junto com outros tratamentos. O [bioestimulador de colágeno](procedure:bioestimulador-de-colageno) é um ótimo parceiro, porque reforça a produção de colágeno por outro caminho. Quando há perda de volume, o preenchimento devolve apoio, e no rosto inteiro esse plano vira o [Full Face](procedure:full-face).',
+                    'Se você sente que o rosto perdeu firmeza e quer uma melhora natural, sem cortes e sem afastamento, venha fazer a sua avaliação. Eu olho o seu grau de flacidez, a qualidade da sua pele e te digo com sinceridade se o ultrassom microfocado é o melhor caminho para você.',
+                ],
+            ],
+        ],
+        'takeaways' => [
+            'O ultrassom microfocado leva calor às camadas profundas do rosto sem cortar a pele.',
+            'O calor contrai o colágeno e estimula o corpo a produzir colágeno novo.',
+            'Ele é indicado para flacidez leve a moderada, no rosto e no pescoço.',
+            'O resultado aparece aos poucos, entre 2 e 6 meses depois da sessão.',
+        ],
+        'faq' => [
+            ['q' => 'Ultrassom microfocado dói?', 'a' => 'Você sente calor e um desconforto nos pontos mais profundos durante a aplicação. Eu ajusto a energia conforme a sua sensibilidade, e a sensação passa logo depois da sessão.'],
+            ['q' => 'Quantas sessões de ultrassom microfocado eu preciso?', 'a' => 'Na maioria das vezes, uma sessão já traz melhora visível. Algumas mulheres se beneficiam de uma segunda sessão, e eu defino isso na avaliação conforme o seu grau de flacidez.'],
+            ['q' => 'Posso voltar ao trabalho no mesmo dia?', 'a' => 'Pode. A pele pode ficar um pouco vermelha ou inchada por algumas horas, mas não há cortes nem curativos, e você segue a sua rotina normalmente.'],
+        ],
+        'related' => ['flacidez-facial', 'bioestimulador-de-colageno', 'microagulhamento', 'full-face'],
+        'sources' => [
+            ['publisher' => 'American Academy of Dermatology', 'title' => 'Many ways to firm sagging skin', 'url' => 'https://www.aad.org/public/cosmetic/younger-looking/firm-sagging-skin', 'year' => 's.d.'],
+            ['publisher' => 'Clinical, Cosmetic and Investigational Dermatology', 'title' => 'Noninvasive skin tightening: focus on new ultrasound techniques', 'url' => 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4327394/', 'year' => '2015'],
         ],
     ],
 
