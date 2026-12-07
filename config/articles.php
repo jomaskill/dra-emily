@@ -47,10 +47,14 @@
 |                        nunca mais. Use só fontes
 |                        verificadas, que sustentem o que o texto afirma.
 |                        O título fica como no original, mesmo com nome de
-|                        marca: a regra de não citar marcas vale para o
-|                        texto do artigo, não para as fontes. A exceção é
-|                        "botox": a palavra gera alerta no Google Ads, então
-|                        fonte com ela no título não entra.
+|                        marca. A exceção é "botox": a palavra gera alerta
+|                        no Google Ads, então fonte com ela no título não
+|                        entra.
+|
+| Marcas: o corpo do artigo pode citar marcas comerciais (Sculptra,
+| Radiesse...). O h1, o excerpt e o slug não, porque aparecem na home e nas
+| páginas de procedimento, que recebem tráfego do Google Ads. "botox" fica
+| fora de tudo.
 |
 | Observação sobre valores: o Código de Ética Odontológica (art. 44, I)
 | proíbe anunciar preços. Por isso o artigo sobre custo
@@ -972,6 +976,106 @@ return [
         'sources' => [
             ['publisher' => 'American Academy of Dermatology', 'title' => 'Many ways to firm sagging skin', 'url' => 'https://www.aad.org/public/cosmetic/younger-looking/firm-sagging-skin', 'year' => 's.d.'],
             ['publisher' => 'Clinical, Cosmetic and Investigational Dermatology', 'title' => 'Noninvasive skin tightening: focus on new ultrasound techniques', 'url' => 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4327394/', 'year' => '2015'],
+        ],
+    ],
+
+    'tipos-de-bioestimulador-de-colageno' => [
+        'title' => 'Sculptra, Radiesse e outros bioestimuladores: qual escolher?',
+        'h1' => 'Bioestimulador de colágeno: entenda os tipos e escolha com tranquilidade',
+        'eyebrow' => 'Bioestimulador',
+        'topics' => ['flacidez-e-firmeza'],
+        'meta_description' => 'Sculptra, Radiesse, Ellansé e outros bioestimuladores de colágeno: como cada um age, quanto dura e como eu escolho o melhor para o seu rosto.',
+        'excerpt' => 'Ficou na dúvida entre os bioestimuladores de colágeno? Explico com calma como cada tipo age e como eu te ajudo a escolher o melhor para o seu rosto.',
+        'published' => '2026-12-06',
+        'updated' => '2026-12-06',
+        'sections' => [
+            [
+                'heading' => 'O que o bioestimulador faz pela sua pele',
+                'body' => [
+                    'Se você está lendo isto, talvez tenha notado que a sua pele mudou um pouco. O contorno ficou menos definido, a pele perdeu o viço e parece mais fina. Isso acontece com todas nós, porque com o tempo o corpo produz menos colágeno, a proteína que deixa o rosto firme. Dá para ajudar a sua pele a voltar a produzir, e de um jeito bem natural.',
+                    'É isso que o [bioestimulador de colágeno](procedure:bioestimulador-de-colageno) faz. Ele é um produto injetável que avisa o seu corpo para fabricar colágeno de novo. O [preenchimento com ácido hialurônico](procedure:preenchimento-facial) repõe volume num ponto específico, enquanto o bioestimulador cuida da qualidade da pele, e quem constrói o resultado é o seu próprio organismo.',
+                    'Os dois tipos que eu mais uso são o ácido poli-L-láctico, que você talvez conheça pelo nome Sculptra, e a hidroxiapatita de cálcio, conhecida como Radiesse. Se você já ouviu os dois nomes e ficou sem saber qual seria o seu, fique tranquila. Vou te explicar com calma como cada um funciona, apresentar outros nomes que você pode ouvir por aí, e a escolha a gente faz em conjunto na avaliação.',
+                ],
+                'figure' => [
+                    'src' => 'blog/tipos-de-bioestimulador-de-colageno/colageno-na-pele.jpg',
+                    'alt' => 'Ilustração de três cortes da pele: à esquerda, muitas fibras de colágeno; no meio, fibras finas e poucas com o tempo; à direita, fibras novas de colágeno depois do bioestimulador',
+                    'caption' => 'Com o tempo, as fibras de colágeno ficam mais finas. O bioestimulador ajuda a pele a formar fibras novas.',
+                ],
+            ],
+            [
+                'heading' => 'Sculptra, o colágeno que chega aos poucos',
+                'body' => [
+                    'O Sculptra é feito de ácido poli-L-láctico, um material sintético que o corpo absorve devagar. É o mesmo tipo de material usado nos pontos cirúrgicos que se dissolvem sozinhos, então é algo que o organismo já sabe receber bem.',
+                    'Logo depois da aplicação, a diferença no espelho é pequena, e isso faz parte do processo. As micropartículas estimulam a pele a produzir colágeno ao redor delas, e a melhora vai aparecendo ao longo das semanas. Eu gosto muito desse ritmo, porque a mudança é tão suave que o que as pessoas costumam notar é só uma pele mais firme e descansada.',
+                    'Ele costuma ser uma ótima escolha quando a firmeza diminuiu no rosto todo, na pele madura ou depois de um emagrecimento rápido, como eu contei no artigo sobre o [rosto de Ozempic](article:rosto-de-ozempic). E o cuidado rende: o efeito pode durar até cerca de dois anos.',
+                ],
+                'figure' => [
+                    'src' => 'blog/tipos-de-bioestimulador-de-colageno/como-o-sculptra-age.jpg',
+                    'alt' => 'Ilustração em três etapas do Sculptra na pele: micropartículas logo após a aplicação, colágeno se formando ao redor delas nas semanas seguintes e colágeno novo nos meses seguintes',
+                    'caption' => 'O Sculptra age aos poucos: as micropartículas estimulam o colágeno e depois são absorvidas pelo corpo.',
+                ],
+            ],
+            [
+                'heading' => 'Radiesse, sustentação desde o começo',
+                'body' => [
+                    'O Radiesse é feito de hidroxiapatita de cálcio, um mineral que o nosso corpo conhece muito bem, porque faz parte dos ossos e dos dentes. Como dentista, é um material muito familiar para mim, e eu acho bonito vê-lo cuidando também da pele do rosto.',
+                    'Ele vem em microesferas dentro de um gel. O gel dá um apoio logo na aplicação, então você já sai do consultório notando um pouco de sustentação. Com o tempo, o gel é absorvido e as microesferas seguem estimulando colágeno novo, que passa a sustentar a região.',
+                    'Ele é ótimo para definir contornos, como a linha da mandíbula e as maçãs do rosto. Também pode ser bem diluído, e aí quase não dá volume e passa a cuidar só da qualidade da pele, no rosto, no pescoço, no colo e até nos braços. O efeito costuma durar em torno de um ano e meio.',
+                    'Um detalhe que eu sempre conto, para você ficar tranquila: o Radiesse aparece em exames de raio X. Se um dia você fizer uma radiografia do rosto, basta avisar quem for analisar o exame.',
+                ],
+                'figure' => [
+                    'src' => 'blog/tipos-de-bioestimulador-de-colageno/como-o-radiesse-age.jpg',
+                    'alt' => 'Ilustração em três etapas do Radiesse na pele: microesferas num gel que levanta a pele na aplicação, o gel sendo absorvido enquanto o colágeno se forma e o colágeno novo sustentando a região',
+                    'caption' => 'O Radiesse dá apoio logo na aplicação, e o colágeno novo assume essa sustentação com o tempo.',
+                ],
+            ],
+            [
+                'heading' => 'Outros bioestimuladores e marcas que você pode ouvir',
+                'body' => [
+                    'Sculptra e Radiesse são os mais conhecidos, mas não são os únicos. Se você já pesquisou sobre o assunto ou conversou com amigas, talvez tenha ouvido outros nomes. Vou te apresentar os principais, para você chegar à avaliação mais tranquila.',
+                    'O Ellansé é feito de policaprolactona, outro material que o corpo absorve com o tempo. Ele age de um jeito parecido com o Radiesse: vem em microesferas dentro de um gel, que dá apoio logo na aplicação, enquanto as microesferas estimulam colágeno novo. Ele também tem versões com durações diferentes, o que me ajuda a ajustar o plano ao que você espera.',
+                    'Existem ainda os híbridos, que unem ácido hialurônico e hidroxiapatita de cálcio no mesmo produto, como o HArmonyCa. O ácido hialurônico dá sustentação na hora, e a hidroxiapatita segue estimulando colágeno com o tempo. E um mesmo ativo pode ter mais de uma marca: o Elleva, por exemplo, é um ácido poli-L-láctico de uma marca brasileira.',
+                ],
+            ],
+            [
+                'heading' => 'Como eu escolho o bioestimulador certo para você',
+                'body' => [
+                    'Você não precisa chegar sabendo qual deles quer. Essa parte é comigo. Eu olho o seu rosto, a região que mais te incomoda e como você prefere ver o resultado chegar, e só então te indico o caminho.',
+                    'Quando a pele está mais fina e a firmeza diminuiu no rosto todo, eu costumo pensar no Sculptra. Quando o que incomoda é o contorno, a mandíbula menos marcada, ou quando a queixa está no pescoço e no colo, o Radiesse costuma ser a minha escolha. Muitas vezes o plano usa um em uma região e o outro em outra, e os demais entram quando combinam melhor com o seu caso.',
+                    'Também tenho os meus cuidados. Nos lábios e na pele fininha ao redor dos olhos eu não uso nenhum dos dois, porque ali outros tratamentos fazem melhor o trabalho. E, diferente do ácido hialurônico, eles não se dissolvem com enzima, por isso eu planejo com carinho cada ponto de aplicação.',
+                    'Quando a [flacidez](procedure:flacidez-facial) pede um pouco mais de sustentação, o bioestimulador combina bem com os [fios de PDO](procedure:fios-de-pdo) e com o [ultrassom microfocado](article:ultrassom-microfocado). Tudo isso a gente conversa sem pressa na avaliação.',
+                ],
+                'figure' => [
+                    'src' => 'blog/tipos-de-bioestimulador-de-colageno/onde-cada-um-entra.jpg',
+                    'alt' => 'Ilustração de um rosto feminino com as regiões em que os bioestimuladores mais conhecidos costumam entrar: Sculptra e Elleva nas laterais do rosto, HArmonyCa nas maçãs do rosto, Ellansé no bigode chinês e no queixo, Radiesse no contorno da mandíbula e Radiesse diluído no pescoço e no colo',
+                    'caption' => 'Os bioestimuladores mais conhecidos e onde cada um costuma entrar. É um mapa geral: o plano de verdade é feito para o seu rosto, na avaliação.',
+                ],
+            ],
+            [
+                'heading' => 'Como é a aplicação e o que esperar depois',
+                'body' => [
+                    'É normal sentir um friozinho na barriga antes da primeira sessão. A aplicação é feita no consultório, leva pouco tempo, e eu vou com calma, conversando com você o tempo todo. Na maioria das vezes você volta à rotina no mesmo dia.',
+                    'Antes de você ir embora, eu explico cada cuidado em casa. No Sculptra, por exemplo, eu peço uma massagem suave na região nos dias seguintes. Em geral são de 1 a 3 sessões, com algumas semanas de intervalo, e o número certo depende do produto e do que a sua pele precisa.',
+                    'Se você sente que a pele perdeu firmeza e quer se reconhecer no espelho, só que mais descansada, venha fazer a sua avaliação. Eu te escuto, olho a sua pele com atenção e te mostro, sem pressa, qual bioestimulador faz mais sentido para você.',
+                ],
+            ],
+        ],
+        'takeaways' => [
+            'Além de Sculptra e Radiesse, existem outros bioestimuladores, como o Ellansé e os híbridos com ácido hialurônico.',
+            'O Sculptra age aos poucos e cuida da firmeza do rosto todo, com resultado discreto.',
+            'O Radiesse dá sustentação desde o começo, define contornos e, diluído, cuida do pescoço e do colo.',
+            'Você não precisa escolher sozinha: eu indico o melhor tipo para você na avaliação.',
+        ],
+        'faq' => [
+            ['q' => 'Qual dura mais, Sculptra ou Radiesse?', 'a' => 'O Sculptra costuma durar até cerca de dois anos, e o Radiesse, em torno de um ano e meio. Isso varia de pessoa para pessoa, e as sessões de manutenção ajudam o resultado a durar mais.'],
+            ['q' => 'Bioestimulador deixa o rosto artificial?', 'a' => 'Ele costuma deixar o rosto com aparência natural, porque quem constrói o resultado é o seu próprio colágeno, aos poucos. Eu planejo a quantidade e as regiões pensando em você continuar se reconhecendo no espelho.'],
+            ['q' => 'Qual é a melhor marca de bioestimulador?', 'a' => 'A melhor é a que combina com o seu rosto e com a região que vamos tratar. Sculptra, Radiesse, Ellansé e os outros agem de jeitos diferentes, e a escolha eu faço com você na avaliação.'],
+        ],
+        'related' => ['bioestimulador-de-colageno', 'flacidez-facial', 'preenchimento-facial', 'fios-de-pdo'],
+        'sources' => [
+            ['publisher' => 'U.S. Food and Drug Administration', 'title' => 'FDA-Approved Dermal Fillers', 'url' => 'https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/fda-approved-dermal-fillers', 'year' => '2020'],
+            ['publisher' => 'RSC Advances', 'title' => 'Injectable fillers: current status, physicochemical properties, function mechanism, and perspectives', 'url' => 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10413051/', 'year' => '2023'],
+            ['publisher' => 'Plastic and Reconstructive Surgery Global Open', 'title' => 'Consensus Recommendations for the Use of Hyperdiluted Calcium Hydroxyapatite (Radiesse) as a Face and Body Biostimulatory Agent', 'url' => 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6467620/', 'year' => '2019'],
         ],
     ],
 

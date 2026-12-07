@@ -6,14 +6,18 @@
  * bruxismo), a page for men, concern pages that lead to their treatments, no
  * brand names that would get Google Ads landing pages rejected, and copy that
  * no longer assumes every patient is a woman.
+ *
+ * Brand names are kept off the pages that receive paid traffic: the home and
+ * the procedure pages. Article bodies may name brands (Sculptra, Radiesse...),
+ * but an article's h1 and excerpt also show on those pages, so the check
+ * below still covers them there.
  */
 $catalogue = require __DIR__.'/../../config/procedures.php';
 $concernSlugs = array_keys(array_filter($catalogue, fn (array $page): bool => ($page['kind'] ?? null) === 'concern'));
 
-$publicPaths = fn (): array => array_merge(
-    ['/', '/artigos', '/sitemap.xml'],
+$adLandingPaths = fn (): array => array_merge(
+    ['/'],
     array_map(fn ($slug) => "/procedimentos/{$slug}", array_keys(require __DIR__.'/../../config/procedures.php')),
-    array_map(fn ($slug) => "/artigos/{$slug}", array_keys(require __DIR__.'/../../config/articles.php')),
 );
 
 it('covers the terms the audience searches for', function (string $term, string $path) {
@@ -91,11 +95,11 @@ it('lists every concern on the homepage, linked to its page', function () use ($
     }
 });
 
-it('never names a commercial product brand on a public page', function (string $path) {
+it('never names a commercial product brand on a paid traffic landing page', function (string $path) {
     $html = mb_strtolower(withoutCitedSources($this->get($path)->assertOk()->getContent()));
 
     expect(preg_match('/sculptra|radiesse|ellans[eé]|restylane|juv[eé]derm|dysport|xeomin/u', $html))->toBe(0);
-})->with($publicPaths);
+})->with($adLandingPaths);
 
 it('does not assume every patient is a woman in procedure, FAQ and article copy', function () {
     $copy = json_encode([config('procedures'), config('faq'), config('articles')], JSON_UNESCAPED_UNICODE);
