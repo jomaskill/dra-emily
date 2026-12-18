@@ -1079,4 +1079,76 @@ return [
         ],
     ],
 
+    'bruxismo-dor-na-mandibula' => [
+        'title' => 'Bruxismo e dor na mandíbula: como aliviar | Dra. Emily Beatriz',
+        'h1' => 'Mandíbula cansada no fim do dia? Entenda o bruxismo e como eu alivio',
+        'eyebrow' => 'Bruxismo',
+        'topics' => ['toxina-botulinica'],
+        'meta_description' => 'Apertar os dentes de dia ou à noite cansa a mandíbula e desgasta os dentes. Veja os sinais do bruxismo e como a toxina botulínica alivia, em BH.',
+        'excerpt' => 'Dezembro aperta, e a mandíbula sente. Explico os sinais do bruxismo, de dia e à noite, e como eu alivio a dor e protejo os seus dentes.',
+        'published' => '2026-12-18',
+        'updated' => '2026-12-18',
+        'sections' => [
+            [
+                'heading' => 'Quando dezembro aperta, a mandíbula sente',
+                'body' => [
+                    'Dezembro chega com prazos, compras, festas e a casa cheia. É uma época linda, e também uma época em que o corpo segura muita tensão. Uma parte dela costuma ir parar num lugar que quase ninguém imagina, a mandíbula.',
+                    'Se no fim do dia você sente o rosto cansado, uma dorzinha na têmpora ou a impressão de que mastigou o dia inteiro, talvez esteja apertando os dentes sem perceber. Esse hábito tem nome, bruxismo, e ele pode acontecer com você acordada, no trânsito ou na frente do computador, e também durante o sono.',
+                    'Fique tranquila. O bruxismo é muito comum, e os especialistas entendem que, em quem tem boa saúde, ele é um comportamento, e não uma doença. Mesmo assim, ele merece cuidado, porque a força que a mandíbula faz pesa nos músculos e nos dentes. Como cirurgiã-dentista, esse é um assunto que eu conheço de perto, e dá para fazer bastante coisa para você se sentir melhor.',
+                ],
+            ],
+            [
+                'heading' => 'Os sinais que o seu corpo dá',
+                'body' => [
+                    'Um detalhe que surpreende muita gente: em repouso, os dentes de cima e os de baixo não deveriam ficar encostados. Eles se tocam para mastigar e para engolir, e só. Se você reparar agora e notar os dentes apertados, ou a mandíbula travada mesmo com a boca fechada, esse já é um sinal.',
+                    'De dia, o apertamento costuma aparecer nos momentos de concentração ou de tensão, dirigindo, respondendo mensagens ou resolvendo um problema do trabalho. À noite, ele vem durante o sono, e muitas vezes quem percebe primeiro é quem dorme ao lado, pelo barulho dos dentes rangendo.',
+                    'Com o tempo, surgem outros sinais. Dor de cabeça ou na mandíbula ao acordar, cansaço para mastigar, uma dor que desce para o pescoço, dentes mais gastos, pequenas trincas e restaurações que quebram sem motivo aparente.',
+                    'Nem toda dor no rosto vem do bruxismo, e é por isso que eu gosto de examinar com calma antes de indicar qualquer tratamento.',
+                ],
+            ],
+            [
+                'heading' => 'Como a toxina botulínica alivia a mandíbula',
+                'body' => [
+                    'O músculo que mais trabalha no bruxismo é o masseter, aquele que você sente endurecer na lateral do rosto quando aperta os dentes. A [toxina botulínica para bruxismo](procedure:toxina-botulinica-bruxismo) é aplicada nele e, quando eu vejo necessidade, também no músculo da têmpora.',
+                    'Ela relaxa o músculo só o suficiente para diminuir a força do apertamento. Você continua mastigando, falando e sorrindo normalmente. Os estudos mostram que, na maioria dos casos, a toxina diminui a dor e a força da mordida, e é essa força que machuca os músculos e desgasta os dentes.',
+                    'A aplicação leva cerca de 20 minutos, com agulhas bem finas, e você volta à rotina no mesmo dia. O efeito vai chegando entre 1 e 4 semanas e dura, em média, de 4 a 6 meses. Quem tem o masseter muito desenvolvido costuma notar ainda um bônus, o contorno do rosto mais suave. Os cuidados depois da aplicação são poucos, e eu conto todos no artigo sobre [tempo de recuperação](article:tempo-de-recuperacao).',
+                    'Faço questão de ser honesta com você. A toxina cuida da força do músculo, mas não apaga o hábito nem o que está por trás dele. Por isso, o meu cuidado com o seu bruxismo vai além da aplicação.',
+                ],
+            ],
+            [
+                'heading' => 'A placa e os cuidados do dia a dia',
+                'body' => [
+                    'Para quem range os dentes dormindo, a placa feita sob medida pelo dentista protege os dentes do atrito durante a noite. A toxina diminui a força, e a placa protege o esmalte. Em muitos casos, uma completa a outra.',
+                    'Para o apertamento de dia, o primeiro passo é perceber. Eu costumo sugerir um lembrete no celular algumas vezes ao dia. Quando ele tocar, confira se os lábios estão fechados, os dentes afastados, a língua solta e os ombros relaxados. Parece simples, e é. Com o tempo, o corpo aprende o caminho sozinho.',
+                    'E cuide da tensão que alimenta tudo isso. Dormir bem, fazer pausas e respirar fundo entre uma tarefa e outra também ajudam a mandíbula, ainda mais numa época agitada como o fim de ano.',
+                ],
+            ],
+            [
+                'heading' => 'Como eu cuido do seu bruxismo',
+                'body' => [
+                    'Na avaliação, eu examino os músculos da mastigação, os dentes e a articulação da mandíbula, e pergunto sobre o seu sono e a sua rotina. Com isso, monto um plano só seu, que pode ter a toxina, a placa ou as duas.',
+                    'Se você também tem vontade de suavizar as linhas de expressão, a gente pode conversar sobre a [toxina botulínica](procedure:toxina-botulinica) no rosto na mesma consulta. Mas o seu alívio vem primeiro.',
+                    'Se você chega ao fim do dia com a mandíbula cansada ou acorda com dor de cabeça, venha fazer a sua avaliação. Eu te escuto, examino com cuidado e te mostro o que faz sentido para você começar o ano com o rosto mais leve.',
+                ],
+            ],
+        ],
+        'takeaways' => [
+            'Bruxismo é apertar ou ranger os dentes, e pode acontecer de dia e durante o sono.',
+            'Mandíbula cansada, dor na têmpora e dentes gastos são sinais para avaliar.',
+            'A toxina botulínica diminui a força do músculo, alivia a dor e protege os dentes.',
+            'A placa e pequenos cuidados no dia a dia completam o tratamento.',
+        ],
+        'faq' => [
+            ['q' => 'Como sei se aperto os dentes durante o dia?', 'a' => 'Repare nos seus dentes algumas vezes ao dia. Em repouso, eles ficam um pouco afastados e só se encostam para mastigar e engolir. Se você nota os dentes apertados ou a mandíbula travada, principalmente quando está concentrada, vale conversar comigo na avaliação.'],
+            ['q' => 'A toxina para bruxismo muda o meu sorriso?', 'a' => 'Eu aplico a toxina no músculo da mastigação, nos pontos certos e na dose pensada para reduzir só o excesso de força. O objetivo é aliviar a mandíbula e preservar a sua expressão. Nos primeiros dias, alimentos bem duros podem cansar um pouco mais para mastigar.'],
+            ['q' => 'Preciso repetir a aplicação?', 'a' => 'Sim, porque o efeito é temporário e dura, em média, de 4 a 6 meses. Com aplicações regulares, o músculo tende a ficar menos forte, e o intervalo entre as sessões pode aumentar. A gente acompanha isso nos retornos.'],
+        ],
+        'related' => ['toxina-botulinica-bruxismo', 'toxina-botulinica', 'harmonizacao-facial'],
+        'sources' => [
+            ['publisher' => 'Journal of Oral Rehabilitation', 'title' => 'International consensus on the assessment of bruxism: Report of a work in progress', 'url' => 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6287494/', 'year' => '2018'],
+            ['publisher' => 'Manual MSD', 'title' => 'Bruxismo', 'url' => 'https://www.msdmanuals.com/pt/profissional/dist%C3%BArbios-odontol%C3%B3gicos/sintomas-de-problemas-dent%C3%A1rios-e-orais/bruxismo', 'year' => '2026'],
+            ['publisher' => 'Toxins', 'title' => 'Botulinum Toxin for Bruxism: An Overview', 'url' => 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12115368/', 'year' => '2025'],
+        ],
+    ],
+
 ];
