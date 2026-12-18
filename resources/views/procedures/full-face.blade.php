@@ -86,6 +86,14 @@
             </div>
         </section>
 
+        @include('partials.page-toc', ['sections' => array_filter([
+            'resultados' => $results->isNotEmpty() ? 'Antes e depois' : null,
+            'o-que-e' => 'O que é',
+            'como-funciona' => 'Como funciona',
+            'faq' => 'Perguntas',
+            'leituras' => 'Para ler',
+        ])])
+
         {{-- ======================================================
              RESULTS (antes e depois)
         ====================================================== --}}
@@ -96,13 +104,6 @@
                                lead="Casos reais atendidos pela Dra. Emily Beatriz."
                                :cta-label="'Agendar avaliação de '.$procedure['name']" />
         @endif
-
-        @include('partials.page-toc', ['sections' => [
-            'o-que-e' => 'O que é',
-            'como-funciona' => 'Como funciona',
-            'faq' => 'Perguntas',
-            'leituras' => 'Para ler',
-        ]])
 
         {{-- ======================================================
              WHAT IS
