@@ -54,6 +54,19 @@ return [
         'featured' => false,
     ],
     [
+        // Mesmo caso de full-face-2, exibido também na página de
+        // harmonização facial masculina.
+        'id' => 'harmonizacao-facial-masculina-1',
+        'procedure' => 'harmonizacao-facial-masculina',
+        'title' => 'Mandíbula marcada, perfil equilibrado',
+        'type' => 'split',
+        'before' => 'resultados/full-face-2-antes.jpg',
+        'after' => 'resultados/full-face-2-depois.jpg',
+        'alt' => 'harmonização facial masculina de perfil com mandíbula e queixo definidos em Belo Horizonte — Dra. Emily Beatriz',
+        'detail' => 'Protocolo Full Face',
+        'featured' => false,
+    ],
+    [
         'id' => 'full-face-3',
         'procedure' => 'full-face',
         'title' => 'Lábios, queixo e mandíbula em harmonia',
