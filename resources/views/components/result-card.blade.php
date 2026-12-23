@@ -5,12 +5,12 @@
 @php
     $procedure = config('procedures.'.$case['procedure']);
     $isVertical = $case['type'] === 'combined' && ($case['layout'] ?? 'horizontal') === 'vertical';
-    $label = 'absolute z-10 bg-ink text-linen text-xs px-2.5 py-1';
+    $label = 'absolute z-10 rounded-full bg-ink text-linen text-xs px-3 py-1';
 @endphp
 
 <article data-result-card="{{ $case['id'] }}"
          {{ $attributes->class('group relative flex flex-col bg-ink') }}>
-    <div class="relative aspect-square overflow-hidden">
+    <div class="relative aspect-square overflow-hidden rounded-2xl">
         @if ($case['type'] === 'combined')
             <x-result-photo :src="$case['image']" :alt="'Antes e depois — '.$case['alt']" position="object-center"
                             sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 85vw" />
@@ -29,8 +29,8 @@
             </div>
         @endif
         {{-- Fotos montadas na vertical têm o "depois" embaixo; na horizontal, à direita. --}}
-        <span class="{{ $label }} top-0 left-0">Antes</span>
-        <span class="{{ $label }} {{ $isVertical ? 'bottom-7 left-0' : 'top-0 right-0' }} !bg-clay">Depois</span>
+        <span class="{{ $label }} top-3 left-3">Antes</span>
+        <span class="{{ $label }} {{ $isVertical ? 'bottom-8 left-3' : 'top-3 right-3' }} !bg-clay">Depois</span>
         {{-- Assinatura exigida pela Resolução CFO 196/2019: nome e registro do profissional na imagem. --}}
         <span class="absolute bottom-0 inset-x-0 z-10 bg-gradient-to-t from-ink/70 to-transparent pt-6 pb-2 text-center text-[10px] tracking-wide text-linen/85">
             Dra. Emily Beatriz · CRO {{ config('clinic.cro') }}

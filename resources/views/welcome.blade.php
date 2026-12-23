@@ -47,6 +47,8 @@
     ];
     [$leadQuote, $leadName] = $testimonials[3];
     $otherTestimonials = collect($testimonials)->except(3);
+
+    $isChristmas = \App\Support\Season::isRunning(config('clinic.christmas'));
 @endphp
 
 <x-site-layout
@@ -63,20 +65,25 @@
     </x-slot:schema>
 
     <main>
+        @if ($isChristmas)
+            @include('partials.christmas-banner')
+        @endif
+
         {{-- ======================================================
              HERO
-             Texto à esquerda, foto sangrando até a borda direita e o fio
-             do logo passando entre os dois.
+             Texto à esquerda, foto em moldura arredondada à direita e o fio
+             do logo passando entre os dois. Em dezembro, enfeites pendem do
+             topo da foto.
         ====================================================== --}}
-        <section class="relative bg-linen pt-18 overflow-hidden">
-            <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,42vw)] lg:min-h-[calc(100svh-4.5rem)]">
+        <section @class(['relative bg-linen overflow-hidden', 'pt-18' => ! $isChristmas])>
+            <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,42vw)] {{ $isChristmas ? 'lg:min-h-[calc(100svh-7.5rem)]' : 'lg:min-h-[calc(100svh-4.5rem)]' }}">
 
                 <div class="relative z-10 flex flex-col justify-end px-5 lg:pr-0 lg:pl-[max(2rem,calc((100vw-80rem)/2+2rem))] pt-12 pb-12 lg:pt-20 lg:pb-24">
                     <h1 class="animate-fade-up text-sm text-ink-soft mb-7 leading-relaxed">
                         Clínica de harmonização facial em Belo Horizonte<span class="hidden sm:inline"> · </span><br class="sm:hidden">Santa Rosa, Pampulha
                     </h1>
 
-                    <p class="animate-fade-up delay-100 font-display text-[clamp(3rem,7.4vw,6.6rem)] leading-[1.02] text-ink lg:-mr-[14%]">
+                    <p class="animate-fade-up delay-100 font-display text-[clamp(3rem,6.3vw,5.9rem)] leading-[1.02] text-ink max-w-[7.4em]">
                         Sinta-se bem cada vez que se <em class="text-clay">olhar</em> no espelho
                     </p>
 
@@ -93,10 +100,12 @@
                     </div>
                 </div>
 
-                <x-thread class="hidden lg:block absolute z-20 left-[44%] top-[26%] w-[26%] pointer-events-none" />
+                @unless ($isChristmas)
+                    <x-thread class="hidden lg:block absolute z-20 left-[42%] top-[17%] w-[24%] pointer-events-none" />
+                @endunless
 
-                <figure class="relative">
-                    <div class="aspect-[4/5] lg:aspect-auto lg:absolute lg:inset-0 bg-sand">
+                <figure class="relative px-3 pb-3 lg:p-6 lg:pl-0">
+                    <div class="relative aspect-[4/5] lg:aspect-auto lg:h-full overflow-hidden rounded-[1.75rem] lg:rounded-[2.5rem] bg-sand">
                         <x-picture src="foto-emily.jpg"
                                    alt="Dra. Emily Beatriz segurando uma seringa de ácido hialurônico, em estúdio"
                                    width="1400"
@@ -104,9 +113,13 @@
                                    loading="eager"
                                    fetchpriority="high"
                                    sizes="(min-width: 1024px) 42vw, 100vw"
+                                   wrapper-class="block w-full h-full lg:absolute lg:inset-0"
                                    class="w-full h-full object-cover object-[30%_top]" />
+                        @if ($isChristmas)
+                            <x-christmas.ornaments class="absolute top-0 left-3 lg:left-6 w-32 lg:w-44 h-auto" />
+                        @endif
                     </div>
-                    <figcaption class="px-5 py-4 lg:p-0 lg:absolute lg:left-0 lg:bottom-0 lg:bg-linen lg:pt-4 lg:pr-6 text-[0.8rem] text-ink-soft leading-relaxed">
+                    <figcaption class="absolute left-6 right-6 bottom-6 lg:left-4 lg:right-10 lg:bottom-10 lg:w-fit rounded-2xl bg-linen/95 px-5 py-3.5 text-[0.8rem] text-ink-soft leading-relaxed">
                         <strong class="text-ink font-semibold">Dra. Emily Beatriz</strong><br>
                         Cirurgiã-dentista · CRO-{{ $cro }} · +{{ $years }} anos cuidando de rostos
                     </figcaption>
@@ -118,6 +131,7 @@
              BEFORE & AFTER
         ====================================================== --}}
         <x-results-gallery id="antes-depois"
+                           carousel
                            :cases="$featuredResults"
                            :cta-url="$waResultados"
                            heading="Veja o que muda quando você se coloca em <em>primeiro lugar</em>"
@@ -131,12 +145,16 @@
             </nav>
         </x-results-gallery>
 
+        @if ($isChristmas)
+            @include('partials.christmas')
+        @endif
+
         {{-- ======================================================
              ABOUT
         ====================================================== --}}
-        <section id="sobre" class="bg-sand/45">
+        <section id="sobre" class="bg-linen">
             <div class="max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32 grid grid-cols-1 lg:grid-cols-[5fr_6fr] gap-14 lg:gap-24 items-center">
-                <div class="aspect-[4/5] overflow-hidden bg-sand -mx-5 lg:mx-0">
+                <div class="reveal aspect-[4/5] overflow-hidden rounded-[1.75rem] lg:rounded-[2.5rem] bg-sand">
                     <x-picture src="foto-emily-2.jpg"
                                sizes="(min-width: 1024px) 520px, 100vw"
                                alt="Dra. Emily Beatriz no consultório de harmonização facial em Belo Horizonte"
@@ -182,8 +200,8 @@
              Entrada pela queixa, com as palavras que o público usa na busca.
              Fonte: entradas de config/procedures.php com a chave "concern".
         ====================================================== --}}
-        <section id="queixas" class="bg-linen">
-            <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-28 lg:pt-40">
+        <section id="queixas" class="bg-sand/45">
+            <div class="max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32">
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-end mb-12 lg:mb-16">
                     <h2 class="font-display text-[clamp(2.4rem,4.6vw,4rem)] leading-[1.04] text-ink">
                         O que mais <em class="text-clay">incomoda</em> você?
@@ -193,11 +211,11 @@
                     </p>
                 </div>
 
-                <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 border-t rule">
+                <ul class="reveal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 lg:gap-5">
                     @foreach ($concerns as $concernSlug => $concernPage)
                         <li>
                             <a href="{{ route('procedure', $concernSlug) }}"
-                               class="group flex h-full items-baseline justify-between gap-6 py-7 border-b rule">
+                               class="group flex h-full items-baseline justify-between gap-6 rounded-2xl bg-linen p-6 lg:p-8 lg:min-h-44 transition-colors duration-300 hover:bg-sand">
                                 <span>
                                     <span class="block font-display text-2xl lg:text-[1.75rem] leading-[1.15] text-ink group-hover:text-clay transition-colors duration-300">{{ $concernPage['concern']['label'] }}</span>
                                     <span class="block mt-2 text-ink-soft leading-relaxed">{{ $concernPage['concern']['desc'] }}</span>
@@ -212,7 +230,7 @@
 
         {{-- ======================================================
              PROCEDURES
-             Índice em linhas: número, nome e descrição.
+             Índice em duas colunas: nome e descrição.
         ====================================================== --}}
         <section id="procedimentos" class="bg-linen">
             <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-24 lg:pt-32 pb-24 lg:pb-32">
@@ -225,21 +243,20 @@
                     </p>
                 </div>
 
-                <ul class="border-t rule">
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-12 lg:gap-x-20 border-t rule">
                     @foreach ($regular as $slug => $proc)
                         @php($includes = $procedures->only($proc['includes'] ?? [])->pluck('name'))
                         <li>
                             <a href="{{ route('procedure', $slug) }}"
-                               class="group grid grid-cols-[2.75rem_1fr] md:grid-cols-[5rem_minmax(0,1fr)_minmax(0,1.1fr)_2rem] gap-x-4 md:gap-x-8 gap-y-2 items-baseline py-7 md:py-8 border-b rule transition-[padding] duration-500 ease-out-quint md:hover:pl-4">
-                                <span class="font-display text-xl text-ochre">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
-                                <span class="font-display text-[clamp(1.6rem,2.8vw,2.4rem)] leading-[1.1] text-ink group-hover:text-clay transition-colors duration-300">{{ $proc['name'] }}</span>
-                                <span class="col-start-2 md:col-start-auto text-ink-soft leading-relaxed max-w-[48ch]">
+                               class="group grid h-full grid-cols-[minmax(0,1fr)_auto] content-start gap-x-6 gap-y-2 items-baseline py-7 border-b rule">
+                                <span class="font-display text-[clamp(1.6rem,2.2vw,2rem)] leading-[1.1] text-ink group-hover:text-clay transition-colors duration-300">{{ $proc['name'] }}</span>
+                                <span class="text-clay transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
+                                <span class="text-ink-soft leading-relaxed max-w-[48ch]">
                                     {{ $proc['card_desc'] }}
                                     @if ($includes->isNotEmpty())
                                         <span class="block mt-2 text-sm text-ink">Pode combinar {{ $includes->join(', ', ' e ') }}.</span>
                                     @endif
                                 </span>
-                                <span class="hidden md:block justify-self-end text-clay transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
                             </a>
                         </li>
                     @endforeach
@@ -265,8 +282,9 @@
              FULL FACE (destaque em argila)
         ====================================================== --}}
         @if ($featured)
-            <section class="bg-clay text-linen">
-                <div class="max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32 grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-14 lg:gap-20 items-center">
+            <section class="bg-linen px-3 lg:px-6">
+                <div class="rounded-[1.75rem] lg:rounded-[2.5rem] bg-clay text-linen">
+                <div class="max-w-7xl mx-auto px-5 lg:px-8 py-20 lg:py-28 grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-14 lg:gap-20 items-center">
                     <div>
                         @if (! empty($featured['card_tagline']))
                             <p class="text-sm text-linen mb-6">{{ $featured['card_tagline'] }}</p>
@@ -295,6 +313,7 @@
                         @endforeach
                     </ul>
                 </div>
+                </div>
             </section>
         @endif
 
@@ -302,10 +321,10 @@
              TESTIMONIALS
         ====================================================== --}}
         <section class="bg-linen">
-            <div class="max-w-7xl mx-auto px-5 lg:px-8 py-28 lg:py-40 grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-16 lg:gap-20 items-start">
-                <figure class="lg:sticky lg:top-32">
+            <div class="max-w-7xl mx-auto lg:px-8 py-24 lg:py-32">
+                <figure class="px-5 lg:px-0">
                     <h2 class="text-sm text-ink-soft mb-8">Palavras de quem se olhou no espelho e se apaixonou</h2>
-                    <blockquote class="font-display text-[clamp(1.8rem,3vw,2.7rem)] leading-[1.18] text-ink max-w-[30ch]">
+                    <blockquote class="font-display text-[clamp(1.8rem,3.6vw,3.2rem)] leading-[1.15] text-ink max-w-[34ch]">
                         “{{ $leadQuote }}”
                     </blockquote>
                     <figcaption class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-ink-soft">
@@ -322,11 +341,12 @@
                     </figcaption>
                 </figure>
 
-                <div class="lg:border-l rule lg:pl-10 border-t lg:border-t-0">
+                <x-strip-controls for="depoimentos" label="Navegar pelos depoimentos" class="mt-14 mb-6 px-5 lg:px-0 text-ink" />
+                <div id="depoimentos" tabindex="0" role="region" aria-label="Mais depoimentos" class="strip lg:gap-5 scroll-px-5 lg:scroll-px-0 px-5 lg:px-0">
                     @foreach ($otherTestimonials as [$quote, $name, $source])
-                        <figure class="py-7 lg:first:pt-0 border-b rule last:border-b-0">
+                        <figure class="flex w-[82vw] max-w-sm flex-col justify-between gap-6 rounded-2xl bg-sand/45 p-6 lg:p-8">
                             <blockquote class="text-ink-soft leading-relaxed text-[0.97rem]">“{{ $quote }}”</blockquote>
-                            <figcaption class="mt-3 text-sm text-ink font-semibold">{{ $name }} <span class="font-normal text-ink-soft">· {{ $source }}</span></figcaption>
+                            <figcaption class="text-sm text-ink font-semibold">{{ $name }} <span class="block font-normal text-ink-soft">{{ $source }}</span></figcaption>
                         </figure>
                     @endforeach
                 </div>

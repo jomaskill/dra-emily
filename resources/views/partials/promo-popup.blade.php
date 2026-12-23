@@ -6,8 +6,7 @@
 --}}
 @php
     $promo = config('clinic.promo');
-    $promoActive = filled($promo['ends'] ?? null)
-        && now('America/Sao_Paulo')->startOfDay()->lte(\Illuminate\Support\Carbon::parse($promo['ends'], 'America/Sao_Paulo'));
+    $promoActive = filled($promo['image'] ?? null) && \App\Support\Season::isRunning($promo);
 @endphp
 
 @if ($promoActive)

@@ -5,12 +5,16 @@
     'heading',
     'lead' => null,
     'ctaLabel' => 'Quero agendar minha avaliação',
+    'carousel' => false,
 ])
+
+@php($cardWidth = $carousel ? 'md:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]' : 'md:w-auto')
 
 {{--
     Galeria de antes e depois. No celular os cards ficam numa faixa com
     rolagem horizontal (o próximo card aparece na borda como convite ao
-    deslize); a partir do tablet viram grade de 2 e depois 3 colunas.
+    deslize); a partir do tablet viram grade de 2 e depois 3 colunas. Com
+    "carousel" a faixa continua em todas as telas, com setas para avançar.
 --}}
 <section id="{{ $id }}" {{ $attributes->class('bg-ink text-linen') }}>
     <div class="max-w-7xl mx-auto lg:px-8 py-24 lg:py-36">
@@ -23,11 +27,20 @@
 
         {{ $slot }}
 
-        <div class="flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory scroll-px-5 px-5 lg:px-0 pb-4 md:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <div id="{{ $id }}-casos"
+             @if ($carousel) tabindex="0" role="region" aria-label="Casos de antes e depois" @endif
+             @class([
+                 'strip scroll-px-5 lg:scroll-px-0 px-5 lg:px-0 pb-4 md:gap-6',
+                 'md:grid md:grid-cols-2 lg:grid-cols-3 md:overflow-visible md:pb-0' => ! $carousel,
+             ])>
             @foreach ($cases as $case)
-                <x-result-card :case="$case" class="w-[82vw] max-w-sm md:w-auto md:max-w-none shrink-0 snap-start" />
+                <x-result-card :case="$case" :class="'w-[82vw] max-w-sm md:max-w-none '.$cardWidth" />
             @endforeach
         </div>
+
+        @if ($carousel)
+            <x-strip-controls :for="$id.'-casos'" label="Navegar pelos resultados" class="hidden md:flex mt-8 px-5 lg:px-0" />
+        @endif
 
         @if (count($cases) > 1)
             <p class="md:hidden px-5 text-linen/60 text-sm mt-3" aria-hidden="true">Deslize para ver mais →</p>
