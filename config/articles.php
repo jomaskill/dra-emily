@@ -1151,4 +1151,98 @@ return [
         ],
     ],
 
+    'estetica-facial-em-2027' => [
+        'title' => 'Estética facial em 2027: tendências | Dra. Emily Beatriz',
+        'h1' => 'O que o seu rosto pede em 2027? Comece o ano com um plano só seu',
+        'eyebrow' => 'Ano novo',
+        'topics' => ['flacidez-e-firmeza'],
+        'meta_description' => 'Pele bem cuidada, colágeno e menos exagero: as tendências da estética facial em 2027 e como a Dra. Emily monta o seu plano do ano, em BH.',
+        'excerpt' => 'Em 2027 a beleza caminha para menos transformação e mais cuidado com a pele. Conto como eu distribuo os tratamentos ao longo do ano, no seu ritmo.',
+        'published' => '2026-12-23',
+        'updated' => '2026-12-23',
+        'sections' => [
+            [
+                'heading' => 'A tendência de 2027 combina com você',
+                'body' => [
+                    'Fim de ano tem dessas coisas. A gente olha as fotos da ceia, repara no próprio rosto e pensa no que gostaria de cuidar no ano que vem. Se você está nesse momento, respira. Dá para fazer isso com calma, sem virar outra pessoa.',
+                    'As previsões para a estética em 2027 falam em menos transformação e mais naturalidade, com a qualidade da pele em primeiro lugar. Eu gosto muito dessa direção, porque é assim que eu já penso o rosto. Uma pele firme e com viço muda a sua aparência inteira, e os seus traços continuam lá.',
+                    'Só que tendência nenhuma conhece o seu rosto. Ela serve de inspiração, e o plano a gente monta olhando para você. Vou te contar como eu costumo organizar um ano de cuidados.',
+                ],
+            ],
+            [
+                'heading' => 'Comece pela pele, e comece em casa',
+                'body' => [
+                    'O primeiro passo do ano cabe na sua bancada do banheiro. Os estudos mostram que quem usa protetor solar todos os dias envelhece menos a pele do que quem passa só de vez em quando. No verão de Belo Horizonte, isso conta ainda mais.',
+                    'Se você nunca conseguiu manter a rotina, tudo bem. Deixe o protetor ao lado da escova de dentes e recomece amanhã. Esse hábito protege o seu colágeno e ajuda a preservar o que a gente fizer depois no consultório.',
+                    'Quando a queixa é textura, poros ou falta de viço, eu penso no [microagulhamento](procedure:microagulhamento). Costumam ser de 3 a 6 sessões, com cerca de um mês entre elas. Como a pele fica sensível ao sol por alguns dias, muita gente prefere o outono e o inverno. Dá para fazer em outras épocas também, desde que você capriche no protetor.',
+                ],
+            ],
+            [
+                'heading' => 'Colágeno pede tempo, por isso entra cedo',
+                'body' => [
+                    'Se a sua pele perdeu firmeza, o [bioestimulador de colágeno](procedure:bioestimulador-de-colageno) é um dos primeiros tratamentos que eu coloco no calendário. Quem faz o trabalho é o seu próprio corpo, aos poucos. As primeiras mudanças aparecem em algumas semanas e o melhor resultado chega depois de alguns meses.',
+                    'Começando em janeiro ou fevereiro, você passa o ano vendo a pele ganhar firmeza. Em geral são de 1 a 3 sessões, e o efeito pode durar até dois anos. Eu acho bonito esse ritmo, porque ninguém nota um antes e depois de um dia para o outro. Notam que você está bem.',
+                    'Existe mais de um tipo, e escolher qual usar é tarefa minha. Se você tem curiosidade, eu expliquei cada um no artigo sobre [os tipos de bioestimulador](article:tipos-de-bioestimulador-de-colageno). Quando o contorno também precisa de sustentação, os [fios de PDO](procedure:fios-de-pdo) podem entrar no plano.',
+                ],
+            ],
+            [
+                'heading' => 'Os ajustes que acompanham o seu ano',
+                'body' => [
+                    'A [toxina botulínica](procedure:toxina-botulinica) suaviza as linhas de expressão e dura de 4 a 6 meses. Para quem gosta de manter o efeito, isso dá umas duas ou três aplicações no ano. Eu prefiro marcar cada uma olhando como o seu rosto está naquele dia, em vez de seguir uma data fixa.',
+                    'O [preenchimento com ácido hialurônico](procedure:preenchimento-facial) aparece na hora e costuma durar de 12 a 18 meses. Eu uso para devolver apoio onde o rosto perdeu, em quantidades pequenas. Muitas vezes deixo essa etapa para depois do colágeno, porque uma pele mais firme pode pedir menos produto.',
+                    'Se você tem medo de ficar com o rosto exagerado, saiba que esse cuidado também é meu. Antes de repor qualquer coisa, eu avalio o que ainda está ali. Falei mais sobre isso no artigo sobre [o que faz uma harmonização parecer natural](article:harmonizacao-facial-natural).',
+                ],
+            ],
+            [
+                'heading' => 'Como a gente monta o seu plano de 2027',
+                'body' => [
+                    'Na avaliação eu quero ouvir você primeiro. O que te incomoda, o que você ama no seu rosto e quais datas importam no seu ano. Um casamento em maio ou uma viagem em julho mudam a ordem das etapas, e é bom saber disso desde o começo.',
+                    'Depois eu te mostro o que faz sentido agora e o que pode esperar. Você não precisa fazer tudo, nem fazer tudo de uma vez. Tem quem comece só pela pele e fique feliz ali. Tem quem queira um plano do [rosto inteiro](procedure:full-face), dividido em etapas.',
+                    'É normal sentir um friozinho na barriga antes da primeira conversa. Venha com as suas dúvidas, sem compromisso de decidir nada na hora. Se 2027 for o ano de se olhar com mais carinho, eu vou adorar cuidar disso com você.',
+                ],
+            ],
+        ],
+        'takeaways' => [
+            'A direção de 2027 é valorizar a pele e manter os seus traços.',
+            'Protetor solar todos os dias é o cuidado mais simples para começar o ano.',
+            'Tratamentos de colágeno levam meses para mostrar o melhor resultado, então vale começar cedo.',
+            'O plano pode ser feito em etapas, no seu ritmo e em volta das suas datas.',
+        ],
+        'faq' => [
+            [
+                'q' => 'Qual procedimento fazer primeiro em 2027?',
+                'a' => 'Depende do que o seu rosto pede. Quando a queixa é firmeza, eu costumo começar pelo bioestimulador de colágeno, que leva alguns meses para mostrar o melhor resultado. Quando o que incomoda são as linhas de expressão, a toxina botulínica pode vir primeiro. A ordem a gente define na avaliação.',
+            ],
+            [
+                'q' => 'Posso começar os tratamentos no verão?',
+                'a' => 'Pode. Eu ajusto a escolha à sua rotina de sol. No microagulhamento, por exemplo, o protetor solar precisa ser rigoroso depois de cada sessão, e muita gente prefere os meses mais frescos. Me conte se você tem praia ou piscina marcada.',
+            ],
+            [
+                'q' => 'Preciso decidir o plano do ano inteiro na primeira avaliação?',
+                'a' => 'Não. Eu te mostro um caminho e você escolhe por onde começar. O plano muda conforme a sua pele responde e conforme a sua vida acontece.',
+            ],
+        ],
+        'related' => ['bioestimulador-de-colageno', 'microagulhamento', 'toxina-botulinica', 'full-face'],
+        'sources' => [
+            [
+                'publisher' => 'Annals of Internal Medicine',
+                'title' => 'Sunscreen and prevention of skin aging: a randomized trial',
+                'url' => 'https://pubmed.ncbi.nlm.nih.gov/23732711/',
+                'year' => '2013',
+            ],
+            [
+                'publisher' => 'American Academy of Dermatology',
+                'title' => 'Microneedling can fade scars, uneven skin tone, and more',
+                'url' => 'https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars',
+                'year' => '2023',
+            ],
+            [
+                'publisher' => 'Journal of Cosmetic Dermatology',
+                'title' => 'Exploring the Safety and Satisfaction of Patients Injected With Collagen Biostimulators—A Prospective Investigation Into Injectable Poly-l-Lactic Acid (PLLA)',
+                'url' => 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11845952/',
+                'year' => '2025',
+            ],
+        ],
+    ],
+
 ];
